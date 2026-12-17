@@ -57,7 +57,7 @@ async function handleMessage(message, env) {
   }
 
   await fetch(
-    https://api.telegram.org/bot${env.BOT_TOKEN}/sendMessage,
+    `https://api.telegram.org/bot${env.BOT_TOKEN}/sendMessage`,
     {
       method: "POST",
       headers: {
